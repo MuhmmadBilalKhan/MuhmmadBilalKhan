@@ -1,0 +1,26 @@
+GITHUB WOW-INSPIRED PROFILE README
+==================================
+
+FILES
+- README.md
+- assets/hero.svg
+- assets/identity.svg
+- assets/focus.svg
+- assets/technology.svg
+- assets/projects.svg
+- assets/momentum.svg
+- assets/contact.svg
+
+HOW TO PUBLISH
+1. Open your public profile repository: https://github.com/MuhmmadBilalKhan/MuhmmadBilalKhan
+2. Upload README.md to the repository root.
+3. Create a folder named assets and upload all seven SVG files into it.
+4. Commit the changes to the main branch.
+5. Refresh your GitHub profile.
+
+IMPORTANT
+- The repository name must exactly match your GitHub username.
+- The SVG panels are custom-made to reproduce the reference style; they are not the original paid GitSkins assets.
+- GitHub statistics and activity graph images use external public services and may occasionally be unavailable.
+- Project links/descriptions are based on the repository names and details visible in your screenshots. Please verify repository URLs and edit descriptions if needed.
+- To replace the temporary AI illustration later, replace assets/hero.svg with an updated hero design or ask for a photo-based version.
