@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="390" viewBox="0 0 1100 390">
+<rect width="1100" height="390" rx="22" fill="#080d1b" stroke="#394057"/>
+<text x="40" y="42" fill="#8994ad" font-family="monospace" font-size="12" letter-spacing="4">PROJECT CONSTELLATION</text>
+<text x="40" y="88" fill="#e7eaf2" font-family="monospace" font-size="25">A universe of work</text><path d="M40 117H1060" stroke="#29344b" stroke-dasharray="5 14"/>
+<g stroke="#34415d" stroke-dasharray="4 8" fill="none"><path d="M175 220L410 170L670 230L925 165"/><path d="M175 220L670 230"/></g>
+<g font-family="monospace" text-anchor="middle">
+ <circle cx="175" cy="220" r="48" fill="#193858" stroke="#4e7da8"/><text x="175" y="226" fill="#dce8f5" font-size="15">API</text><text x="175" y="296" fill="#e7eaf2" font-size="18">task-api</text><text x="175" y="322" fill="#8994ad" font-size="12">Python API project</text>
+ <circle cx="410" cy="170" r="58" fill="#183e57" stroke="#4e7da8"/><text x="410" y="176" fill="#dce8f5" font-size="15">AI / ML</text><text x="410" y="260" fill="#e7eaf2" font-size="18">acds-threat-classification</text><text x="410" y="286" fill="#8994ad" font-size="12">Threat classification</text>
+ <circle cx="670" cy="230" r="48" fill="#5b4b22" stroke="#b6a16a"/><text x="670" y="236" fill="#f5e9c8" font-size="15">DATA</text><text x="670" y="306" fill="#e7eaf2" font-size="18">financial-statements-dashboard</text><text x="670" y="332" fill="#8994ad" font-size="12">Financial data dashboard</text>
+ <circle cx="925" cy="165" r="54" fill="#292b55" stroke="#777ac4"/><text x="925" y="171" fill="#e4e4ff" font-size="15">WEB</text><text x="925" y="250" fill="#e7eaf2" font-size="18">Asma-Veil</text><text x="925" y="276" fill="#8994ad" font-size="12">E-commerce website</text>
+</g>
+<text x="40" y="365" fill="#8994ad" font-family="monospace" font-size="12">SELECTED PUBLIC REPOSITORIES · OPEN THE PROJECT LINKS BELOW</text>
+</svg>

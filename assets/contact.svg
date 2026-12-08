@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="250" viewBox="0 0 1100 250">
+<rect width="1100" height="250" rx="22" fill="#080d1b" stroke="#394057"/>
+<text x="40" y="42" fill="#8994ad" font-family="monospace" font-size="12" letter-spacing="4">OPEN CHANNEL</text>
+<text x="40" y="96" fill="#e7eaf2" font-family="monospace" font-size="27">Build the next chapter</text>
+<path d="M40 122H1060" stroke="#29344b" stroke-dasharray="5 14"/>
+<text x="44" y="172" fill="#d9c66d" font-family="monospace" font-size="16">GITHUB</text><text x="44" y="204" fill="#c5ccda" font-family="Arial,sans-serif" font-size="18">@MuhmmadBilalKhan</text>
+<circle cx="900" cy="158" r="54" fill="#17284c" stroke="#526b9e"/><circle cx="900" cy="158" r="39" fill="none" stroke="#7b8db8" stroke-dasharray="3 8"/><text x="900" y="165" text-anchor="middle" fill="#e7eaf2" font-family="monospace" font-size="19">AI</text>
+</svg>

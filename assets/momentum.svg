@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="240" viewBox="0 0 1100 240">
+<rect width="1100" height="240" rx="22" fill="#080d1b" stroke="#394057"/>
+<text x="40" y="42" fill="#8994ad" font-family="monospace" font-size="12" letter-spacing="4">PROFILE SIGNAL</text>
+<text x="40" y="86" fill="#e7eaf2" font-family="monospace" font-size="24">Momentum, made visible</text><path d="M40 110H1060" stroke="#29344b" stroke-dasharray="5 14"/>
+<g font-family="monospace" text-anchor="middle">
+ <text x="150" y="165" fill="#e7eaf2" font-size="34">LIVE</text><text x="150" y="195" fill="#8994ad" font-size="12">REPOSITORIES</text>
+ <text x="420" y="165" fill="#e7eaf2" font-size="34">LIVE</text><text x="420" y="195" fill="#8994ad" font-size="12">STARS</text>
+ <text x="690" y="165" fill="#e7eaf2" font-size="34">LIVE</text><text x="690" y="195" fill="#8994ad" font-size="12">CONTRIBUTIONS</text>
+ <text x="960" y="165" fill="#e7eaf2" font-size="34">LIVE</text><text x="960" y="195" fill="#8994ad" font-size="12">FOLLOWERS</text>
+</g></svg>

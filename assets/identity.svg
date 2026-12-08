@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300">
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#080d1b"/><stop offset="1" stop-color="#111a2d"/></linearGradient><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#253149" opacity=".35"/></pattern></defs>
+<rect width="1100" height="300" rx="22" fill="url(#b)" stroke="#394057"/><rect width="1100" height="300" rx="22" fill="url(#g)"/>
+<text x="40" y="42" fill="#8994ad" font-family="monospace" font-size="12" letter-spacing="4">IDENTITY, WITH SIGNAL</text>
+<text x="42" y="103" fill="#e7eaf2" font-family="Arial,sans-serif" font-size="31" font-weight="bold">AI Engineer in progress.</text>
+<text x="42" y="151" fill="#c5ccda" font-family="Arial,sans-serif" font-size="20">Focused on Machine Learning, Applied AI,</text>
+<text x="42" y="181" fill="#c5ccda" font-family="Arial,sans-serif" font-size="20">and AI-driven cybersecurity.</text>
+<text x="42" y="239" fill="#d9c66d" font-family="monospace" font-size="13" letter-spacing="2">FOCUS: LEARN  /  BUILD  /  IMPROVE</text>
+<path d="M700 32V268" stroke="#394057"/>
+<rect x="744" y="48" width="292" height="42" rx="8" fill="#253149"/><text x="765" y="75" fill="#d9e0ed" font-family="monospace" font-size="17">LIVE SIGNAL</text>
+<g fill="#e7eaf2" font-family="Arial,sans-serif" font-size="22"><text x="746" y="133">Projects  <tspan fill="#d9c66d">04</tspan></text><text x="746" y="177">Location  Pakistan</text><text x="746" y="221">Open to learning &amp; collaboration</text></g>
+</svg>
